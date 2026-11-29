@@ -46,19 +46,19 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 
 | repository | last pushed (UTC) |
 |---|---|
-| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-11-28 16:52:10 |
+| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-11-28 23:39:05 |
 
 ## estate
 
 | repository | last pushed (UTC) |
 |---|---|
+| [stars](https://github.com/Ventusltd/stars) | 2026-11-29 00:52:10 |
+| [particle-physics-drawing-engine](https://github.com/Ventusltd/particle-physics-drawing-engine) | 2026-11-28 23:45:01 |
+| [spiders](https://github.com/Ventusltd/spiders) | 2026-11-28 23:38:08 |
+| [globalgrid2050](https://github.com/Ventusltd/globalgrid2050) | 2026-11-28 23:24:13 |
 | [neural-link-between-agents](https://github.com/Ventusltd/neural-link-between-agents) | 2026-11-28 20:27:22 |
 | [satnav](https://github.com/Ventusltd/satnav) | 2026-11-28 20:27:20 |
-| [stars](https://github.com/Ventusltd/stars) | 2026-11-28 19:10:29 |
-| [globalgrid2050](https://github.com/Ventusltd/globalgrid2050) | 2026-11-28 18:07:10 |
 | [globalgrid2050-homepage](https://github.com/Ventusltd/globalgrid2050-homepage) | 2026-11-28 18:05:36 |
-| [particle-physics-drawing-engine](https://github.com/Ventusltd/particle-physics-drawing-engine) | 2026-11-28 17:38:23 |
-| [spiders](https://github.com/Ventusltd/spiders) | 2026-11-28 17:30:36 |
 | [vedic-](https://github.com/Ventusltd/vedic-) | 2026-11-28 12:18:57 |
 | [legislation](https://github.com/Ventusltd/legislation) | 2026-11-28 12:14:48 |
 | [cvaa](https://github.com/Ventusltd/cvaa) | 2026-11-28 00:53:16 |
