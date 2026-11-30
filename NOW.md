@@ -24,7 +24,7 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 
 | repository | last pushed (UTC) |
 |---|---|
-| [kuiper-belt](https://github.com/Ventusltd/kuiper-belt) | 2026-11-29 20:41:36 |
+| [kuiper-belt](https://github.com/Ventusltd/kuiper-belt) | 2026-11-30 08:38:02 |
 | [cosmic](https://github.com/Ventusltd/cosmic) | 2026-11-28 00:00:40 |
 | [kuiper-drawing-engine](https://github.com/Ventusltd/kuiper-drawing-engine) | 2026-09-27 13:52:03 |
 | [kuiper-ship](https://github.com/Ventusltd/kuiper-ship) | 2026-09-21 16:29:43 |
@@ -46,15 +46,15 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 
 | repository | last pushed (UTC) |
 |---|---|
-| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-11-30 00:08:57 |
+| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-11-30 08:13:25 |
 
 ## estate
 
 | repository | last pushed (UTC) |
 |---|---|
-| [stars](https://github.com/Ventusltd/stars) | 2026-11-30 00:47:22 |
+| [stars](https://github.com/Ventusltd/stars) | 2026-11-30 10:36:49 |
+| [spiders](https://github.com/Ventusltd/spiders) | 2026-11-30 08:02:47 |
 | [particle-physics-drawing-engine](https://github.com/Ventusltd/particle-physics-drawing-engine) | 2026-11-30 00:25:57 |
-| [spiders](https://github.com/Ventusltd/spiders) | 2026-11-30 00:02:52 |
 | [globalgrid2050](https://github.com/Ventusltd/globalgrid2050) | 2026-11-29 23:38:38 |
 | [compass](https://github.com/Ventusltd/compass) | 2026-11-29 22:56:54 |
 | [vedic-](https://github.com/Ventusltd/vedic-) | 2026-11-29 22:49:07 |
