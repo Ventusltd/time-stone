@@ -39,28 +39,29 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 
 | repository | last pushed (UTC) |
 |---|---|
-| [gridatlas](https://github.com/Ventusltd/gridatlas) | 2026-11-29 20:06:56 |
+| [gridatlas](https://github.com/Ventusltd/gridatlas) | 2026-12-01 21:34:16 |
 | [data-gridatlas](https://github.com/Ventusltd/data-gridatlas) | 2026-09-03 02:43:38 |
 
 ## pipelinenews
 
 | repository | last pushed (UTC) |
 |---|---|
-| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-11-30 21:26:04 |
+| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-12-01 10:52:36 |
 
 ## estate
 
 | repository | last pushed (UTC) |
 |---|---|
-| [stars](https://github.com/Ventusltd/stars) | 2026-11-30 23:43:03 |
-| [spiders](https://github.com/Ventusltd/spiders) | 2026-11-30 22:26:33 |
-| [globalgrid2050](https://github.com/Ventusltd/globalgrid2050) | 2026-11-30 17:36:07 |
+| [spiders](https://github.com/Ventusltd/spiders) | 2026-12-01 15:58:07 |
+| [neural-link-between-agents](https://github.com/Ventusltd/neural-link-between-agents) | 2026-12-01 15:11:49 |
+| [stars](https://github.com/Ventusltd/stars) | 2026-12-01 12:15:10 |
+| [data-grid-gb](https://github.com/Ventusltd/data-grid-gb) | 2026-12-01 11:15:41 |
+| [globalgrid2050](https://github.com/Ventusltd/globalgrid2050) | 2026-12-01 08:23:42 |
+| [particle-physics-drawing-engine](https://github.com/Ventusltd/particle-physics-drawing-engine) | 2026-12-01 05:52:17 |
 | [opensea](https://github.com/Ventusltd/opensea) | 2026-11-30 15:48:32 |
 | [vedic-](https://github.com/Ventusltd/vedic-) | 2026-11-30 14:24:20 |
 | [legislation](https://github.com/Ventusltd/legislation) | 2026-11-30 14:19:03 |
-| [particle-physics-drawing-engine](https://github.com/Ventusltd/particle-physics-drawing-engine) | 2026-11-30 13:56:48 |
 | [compass](https://github.com/Ventusltd/compass) | 2026-11-29 22:56:54 |
-| [neural-link-between-agents](https://github.com/Ventusltd/neural-link-between-agents) | 2026-11-29 22:15:03 |
 | [ventusltd.com](https://github.com/Ventusltd/ventusltd.com) | 2026-11-29 20:07:02 |
 | [cvaa](https://github.com/Ventusltd/cvaa) | 2026-11-29 20:06:58 |
 | [satnav](https://github.com/Ventusltd/satnav) | 2026-11-29 20:06:53 |
@@ -70,7 +71,6 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 | [132kV](https://github.com/Ventusltd/132kV) | 2026-11-27 15:35:01 |
 | [testcode](https://github.com/Ventusltd/testcode) | 2026-11-26 02:45:49 |
 | [star-solar-star](https://github.com/Ventusltd/star-solar-star) | 2026-11-18 10:39:58 |
-| [data-grid-gb](https://github.com/Ventusltd/data-grid-gb) | 2026-11-17 18:09:00 |
 | [data-gb-electricity](https://github.com/Ventusltd/data-gb-electricity) | 2026-11-17 02:05:53 |
 | [cyber-resilience](https://github.com/Ventusltd/cyber-resilience) | 2026-11-14 03:33:35 |
 | [data-centres-gb](https://github.com/Ventusltd/data-centres-gb) | 2026-11-07 22:03:41 |
