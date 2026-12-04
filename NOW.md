@@ -24,7 +24,7 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 
 | repository | last pushed (UTC) |
 |---|---|
-| [kuiper-belt](https://github.com/Ventusltd/kuiper-belt) | 2026-12-04 08:02:43 |
+| [kuiper-belt](https://github.com/Ventusltd/kuiper-belt) | 2026-12-04 15:01:51 |
 | [cosmic](https://github.com/Ventusltd/cosmic) | 2026-11-28 00:00:40 |
 | [kuiper-drawing-engine](https://github.com/Ventusltd/kuiper-drawing-engine) | 2026-09-27 13:52:03 |
 | [kuiper-ship](https://github.com/Ventusltd/kuiper-ship) | 2026-09-21 16:29:43 |
@@ -39,26 +39,28 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 
 | repository | last pushed (UTC) |
 |---|---|
-| [gridatlas](https://github.com/Ventusltd/gridatlas) | 2026-12-04 04:14:04 |
+| [gridatlas](https://github.com/Ventusltd/gridatlas) | 2026-12-04 18:11:06 |
 | [data-gridatlas](https://github.com/Ventusltd/data-gridatlas) | 2026-09-03 02:43:38 |
 
 ## pipelinenews
 
 | repository | last pushed (UTC) |
 |---|---|
-| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-12-04 08:56:34 |
+| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-12-04 19:02:27 |
 
 ## estate
 
 | repository | last pushed (UTC) |
 |---|---|
+| [gemini](https://github.com/Ventusltd/gemini) | 2026-12-04 17:47:13 |
+| [stars](https://github.com/Ventusltd/stars) | 2026-12-04 17:29:07 |
+| [neural-link-between-agents](https://github.com/Ventusltd/neural-link-between-agents) | 2026-12-04 16:14:32 |
+| [particle-physics-drawing-engine](https://github.com/Ventusltd/particle-physics-drawing-engine) | 2026-12-04 15:00:04 |
+| [globalgrid2050](https://github.com/Ventusltd/globalgrid2050) | 2026-12-04 14:19:39 |
+| [registry_of_all_content_in_repos_and_dependencies](https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies) | 2026-12-04 13:07:52 |
 | [spiders](https://github.com/Ventusltd/spiders) | 2026-12-04 09:38:16 |
-| [globalgrid2050](https://github.com/Ventusltd/globalgrid2050) | 2026-12-04 09:13:15 |
-| [stars](https://github.com/Ventusltd/stars) | 2026-12-04 08:45:02 |
 | [vedic-](https://github.com/Ventusltd/vedic-) | 2026-12-04 04:48:09 |
 | [legislation](https://github.com/Ventusltd/legislation) | 2026-12-04 04:45:10 |
-| [particle-physics-drawing-engine](https://github.com/Ventusltd/particle-physics-drawing-engine) | 2026-12-04 04:31:29 |
-| [neural-link-between-agents](https://github.com/Ventusltd/neural-link-between-agents) | 2026-12-04 04:16:08 |
 | [globalgrid2050-homepage](https://github.com/Ventusltd/globalgrid2050-homepage) | 2026-12-04 02:39:57 |
 | [132kV](https://github.com/Ventusltd/132kV) | 2026-12-03 05:35:05 |
 | [testcode](https://github.com/Ventusltd/testcode) | 2026-12-02 10:59:00 |
@@ -113,13 +115,11 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 | [claude](https://github.com/Ventusltd/claude) | 2026-09-13 09:40:48 |
 | [gridmachine1](https://github.com/Ventusltd/gridmachine1) | 2026-09-07 23:21:42 |
 | [gridmachine2](https://github.com/Ventusltd/gridmachine2) | 2026-09-07 22:28:43 |
-| [registry_of_all_content_in_repos_and_dependencies](https://github.com/Ventusltd/registry_of_all_content_in_repos_and_dependencies) | 2026-09-07 10:50:50 |
 | [chatgpt-audits](https://github.com/Ventusltd/chatgpt-audits) | 2026-09-07 10:15:35 |
 | [cable-trench-or-drill](https://github.com/Ventusltd/cable-trench-or-drill) | 2026-09-06 04:33:28 |
 | [linux-for-the-power-grid](https://github.com/Ventusltd/linux-for-the-power-grid) | 2026-09-05 18:04:02 |
 | [studies](https://github.com/Ventusltd/studies) | 2026-09-04 23:16:11 |
 | [globalgrid2050-hompage](https://github.com/Ventusltd/globalgrid2050-hompage) | 2026-09-04 22:33:38 |
-| [gemini](https://github.com/Ventusltd/gemini) | 2026-09-03 04:02:33 |
 | [codex-chatgpt](https://github.com/Ventusltd/codex-chatgpt) | 2026-09-03 04:02:31 |
 | [data-interconnectors](https://github.com/Ventusltd/data-interconnectors) | 2026-08-31 23:25:50 |
 | [data-federation-map-for-globalgrid2050-all-repos](https://github.com/Ventusltd/data-federation-map-for-globalgrid2050-all-repos) | 2026-08-31 23:25:46 |
