@@ -24,8 +24,8 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 
 | repository | last pushed (UTC) |
 |---|---|
-| [cosmic](https://github.com/Ventusltd/cosmic) | 2026-12-07 01:46:39 |
-| [kuiper-belt](https://github.com/Ventusltd/kuiper-belt) | 2026-12-06 20:51:43 |
+| [cosmic](https://github.com/Ventusltd/cosmic) | 2026-12-07 11:24:10 |
+| [kuiper-belt](https://github.com/Ventusltd/kuiper-belt) | 2026-12-07 08:28:51 |
 | [kuiper-ship](https://github.com/Ventusltd/kuiper-ship) | 2026-12-05 10:34:30 |
 | [kuiper-drawing-engine](https://github.com/Ventusltd/kuiper-drawing-engine) | 2026-12-05 10:34:28 |
 
@@ -46,21 +46,22 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 
 | repository | last pushed (UTC) |
 |---|---|
-| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-12-06 21:51:06 |
+| [pipelinenews](https://github.com/Ventusltd/pipelinenews) | 2026-12-07 03:27:46 |
 
 ## estate
 
 | repository | last pushed (UTC) |
 |---|---|
-| [neural-link-between-agents](https://github.com/Ventusltd/neural-link-between-agents) | 2026-12-07 01:54:49 |
-| [globalgrid2050](https://github.com/Ventusltd/globalgrid2050) | 2026-12-07 01:50:23 |
-| [drone-view](https://github.com/Ventusltd/drone-view) | 2026-12-07 01:43:47 |
-| [cvaa](https://github.com/Ventusltd/cvaa) | 2026-12-07 01:39:48 |
-| [data-grid-gb](https://github.com/Ventusltd/data-grid-gb) | 2026-12-07 01:30:20 |
+| [neural-link-between-agents](https://github.com/Ventusltd/neural-link-between-agents) | 2026-12-07 11:46:23 |
+| [cvaa](https://github.com/Ventusltd/cvaa) | 2026-12-07 11:31:07 |
+| [drone-view](https://github.com/Ventusltd/drone-view) | 2026-12-07 11:29:26 |
+| [lidar](https://github.com/Ventusltd/lidar) | 2026-12-07 11:09:37 |
+| [globalgrid2050](https://github.com/Ventusltd/globalgrid2050) | 2026-12-07 10:14:37 |
+| [data-grid-gb](https://github.com/Ventusltd/data-grid-gb) | 2026-12-07 09:20:58 |
+| [stars](https://github.com/Ventusltd/stars) | 2026-12-07 03:50:40 |
+| [globalgrid2050-homepage](https://github.com/Ventusltd/globalgrid2050-homepage) | 2026-12-07 03:34:41 |
+| [spiders](https://github.com/Ventusltd/spiders) | 2026-12-07 02:28:49 |
 | [particle-physics-drawing-engine](https://github.com/Ventusltd/particle-physics-drawing-engine) | 2026-12-07 00:21:55 |
-| [globalgrid2050-homepage](https://github.com/Ventusltd/globalgrid2050-homepage) | 2026-12-06 23:42:56 |
-| [stars](https://github.com/Ventusltd/stars) | 2026-12-06 22:07:22 |
-| [spiders](https://github.com/Ventusltd/spiders) | 2026-12-06 20:23:54 |
 | [vedic-](https://github.com/Ventusltd/vedic-) | 2026-12-06 12:35:46 |
 | [legislation](https://github.com/Ventusltd/legislation) | 2026-12-06 12:30:52 |
 | [132kV](https://github.com/Ventusltd/132kV) | 2026-12-05 14:41:54 |
@@ -125,7 +126,6 @@ Rebuilt by `tools/watch.py` from `ledger.tsv` and `site.tsv`. Newest change firs
 | [lightning](https://github.com/Ventusltd/lightning) | 2026-11-01 16:10:17 |
 | [floating-solar-pv](https://github.com/Ventusltd/floating-solar-pv) | 2026-10-31 21:57:39 |
 | [v11](https://github.com/Ventusltd/v11) | 2026-10-19 14:54:25 |
-| [lidar](https://github.com/Ventusltd/lidar) | 2026-09-27 13:52:05 |
 | [graphics-engines-open-source](https://github.com/Ventusltd/graphics-engines-open-source) | 2026-09-27 13:52:01 |
 | [globalgrid2050-ip-and-mac-addresses](https://github.com/Ventusltd/globalgrid2050-ip-and-mac-addresses) | 2026-09-25 01:46:50 |
 | [grid-distance-maths](https://github.com/Ventusltd/grid-distance-maths) | 2026-09-21 00:41:09 |
